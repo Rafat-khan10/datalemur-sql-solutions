@@ -14,7 +14,7 @@ SQL solutions to DataLemur problems (Easy & Medium).
 | Difficulty | Solved |
 |------------|--------|
 | Easy       | 9   |
-| Medium     | 11   |
+| Medium     | 15   |
 | Hard       | 6   |
 
 ## 🔗 Profile
